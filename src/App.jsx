@@ -105,6 +105,24 @@ const projects = [
     gradient: 'linear-gradient(135deg, #d4a373, #606c38)',
     link: 'https://elzhan12.github.io/qazaqrepublic-shop/',
   },
+  {
+    id: 4,
+    title: 'Apple Store',
+    category: 'интернет-магазин',
+    description: 'Интернет-магазин техники Apple на React с 3D-моделью iPhone, корзиной и анимациями.',
+    tags: ['React', 'Three.js', 'CSS', '3D'],
+    gradient: 'linear-gradient(135deg, #0a0a0a, #4ade80)',
+    link: 'https://elzhan12.github.io/apple-store/',
+  },
+  {
+    id: 5,
+    title: 'Chest Launcher',
+    category: 'лаунчер Minecraft',
+    description: 'Премиальный лаунчер Minecraft: все версии, авто-установка, офлайн-аккаунт, консоль и авто-Java. Сайт с логотипом и скачиванием.',
+    tags: ['HTML', 'CSS', 'JS', 'Electron'],
+    gradient: 'linear-gradient(135deg, #14532d, #4ade80)',
+    link: 'https://elzhan12.github.io/chest-launcher/',
+  },
 ]
 
 const terminalLines = [
